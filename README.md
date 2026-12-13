@@ -4,11 +4,11 @@
 
 ### Vendas por Mês
 
-![Vendas](screenshots/vendas_por_mes.png)
+![Vendas](Screenshots/vendas_por_mes.png)
 
 ### Top Produtos
 
-![Produtos](screenshots/top5_produtos.png)
+![Produtos](Screenshots/top5_produtos.png)
 
 Projeto de análise de dados desenvolvido com Python, Pandas e Matplotlib.
 
